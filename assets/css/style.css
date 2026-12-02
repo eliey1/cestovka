@@ -1,6 +1,14 @@
+
+
+
 /* ==================== IMPORT FONTOV ==================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+
+
+
 
 /* ==================== CSS PREMENNÉ ==================== */
 
@@ -15,14 +23,23 @@
   --pozadie-svetla: #f9fafb;
 
 
+  /* Fonts */
   --font-nadpisy: 'Montserrat', sans-serif;
   --font-body: 'Open Sans', sans-serif;
 
+
+    /* Medzery */
   --medzera-s: 1rem;
   --medzera-m: 1.5rem;
   --medzera-l: 2rem;
   --medzera-x: 3rem;
 }
+
+
+
+
+
+
 
 body{
   font-family: var(--font-body);
@@ -46,6 +63,9 @@ h1,h2,h3{
   font-family: var(--font-nadpisy);
   margin: 0;
 }
+
+
+
 
 
 /* ==================== HLAVIČKA ==================== */
@@ -90,7 +110,7 @@ h1,h2,h3{
  
  
  
-/* Hero Sekcia */
+/* ==================== HERO SEKCIA ==================== */
  
 .hero{
  
@@ -110,6 +130,7 @@ h1,h2,h3{
     border-radius: 4px;
     font-weight: 600;
     transition: all, 0.3s;
+    color: white;
 }
  
 .tlacidlo:hover{
@@ -119,18 +140,120 @@ h1,h2,h3{
 }
 
 
-.dovody__nadpis {
-    text-align: center;
-    
+
+
+/* ==================== DOVODY SEKCIA ==================== */
+
+
+.sekcia {
+    background-color: var(--pozadie-svetla);
+    padding: var(--medzera-x) 0;
 }
+
+.sekcia__nadpis {
+    text-align: center;
+    padding-bottom: var(--medzera-x);
+}
+
+
+.kontajner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--medzera-x);
+}
+
+
+
+
+/* ==================== VYHODY SEKCIA ==================== */
 
 .vyhody {
     display: grid;
     grid-template-columns: 1fr;
+    gap: var(--medzera-m); 
 }
 
 .vyhoda {
     background-color: var(--pozadie-biela);
     padding: var(--medzera-m);
     box-shadow: 0 2px 8px rgb(0,0,0,0.1);
+}
+
+.vyhoda:hover {
+    transform: translateY(-4px);
+}
+
+
+.vyhoda__nazov {
+    color: var(--primarna);
+}
+
+
+.vyhoda__text {
+    color: var(--text-stredny);
+}
+
+
+
+
+/* ==================== DESTINACIA SEKCIA ==================== */
+
+.destinacie {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medzera-m);
+}
+
+.destinacia {
+  background-color: var(--pozadie-biela);
+  box-shadow: 0 2px 8px rgb(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+
+}
+
+
+.destinacia__nazov {
+ color: black;
+font-weight: 700;
+padding: var(--medzera-s);
+}
+
+
+.destinacia__text {
+    color: var(--text-stredny);
+    padding: var(--medzera-s);
+}
+
+
+.destinacia__cena {
+    color: var(--akcent);
+    font-weight: 600;
+    font-size: large;
+    padding: var(--medzera-s);
+}
+
+
+.tlacidlo2 {
+     background-color: var(--akcent);
+    padding: 0.45rem var(--medzera-m);
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all, 0.3s;
+    color: white;
+    margin: var(--medzera-m);
+}
+
+
+ .destinacia img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+
+}
+
+.desrinacia__popis {
+   
+    
 }
